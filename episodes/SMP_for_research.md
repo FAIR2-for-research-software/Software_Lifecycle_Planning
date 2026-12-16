@@ -109,7 +109,7 @@ How will you develop your code? Multiple ways exist to manage the development of
   projects with evolving requirements.
 
 Whatever method of project management you choose, ensure that it is fostering collaboration within the group. Both have
-their advantages but keep in mind that research is an iterative provess involving a lot of trial-and-error cycles and
+their advantages but keep in mind that research is an iterative process involving a lot of trial-and-error cycles and
 experimentation. Communication will be a key aspect of success. It might be interesting to have short development
 cycles with an iterative approach in which case an Agile approach would be more suited. This will help you analyse
 intermediary research outcomes, review the development of the software (and documentation) and overall progress and
@@ -187,13 +187,13 @@ know where to find it and how to use it (**Findable** and **Reusable**). It come
 - **License**: This is probably one of the most basic items of the software management plan. If there is no license for
   your software people won't know if they have the right to reuse your software. No license means that you retain all
   the rights to your source code and no one may reproduce, distribute or create derivative works from your code (which is
-  the opposite of research philosophy). Please see the chapter on intellectual property and software licenses for more
-  details **[link TBD]**.
+  the opposite of research philosophy). Please see the chapter on [intellectual property and software licenses][licenses]
+  for more details.
 
 - **Documentation** is paramount, the main group that will help is your future self and members of your team! Research
   projects often span several years during which new members will join and some will leave the team. If it takes someone
   6 months just to understand the software that the team is developing that is wasted time. If you want a sustainable
-  project, write good documentation. In addition, If you produce software with a good documentation it will be more
+  project, write good documentation. In addition, if you produce software with a good documentation it will be more
   likely used by the community and then you might get credit for it! Make sure that the documentation is easily
   accessible (e.g. a website) and tailored to future researchers and the academic community in your research domain. You
   should describe the research question the software seeks to solve as well as how the software works and should be
@@ -203,16 +203,16 @@ know where to find it and how to use it (**Findable** and **Reusable**). It come
   download it freely. Collaborative development platform such as [Github][gh] and [GitLab][gl] are not made to store
   software on the long term. More persistent platforms designed for the sharing of research output exist such as
   [Figshare][figshare] and [Zenodo][zenodo] and should be used for long term storage of software. Please see chapter on
-  dissemination for more details **[Link TBD]**.
+  [dissemination][dissemination] for more details.
 
 To go a little bit further, you might want to take extra step in the dissemination direction:
 
-- **Publication**: Once you release your software, you might want to publish it! Numerous journals accept papera about
+- **Publication**: Once you release your software, you might want to publish it! Numerous journals accept papers about
   research software. Some are generalists (e.g. [JOSS][joss], JORS, [SoftwareX][softwarex] to name a few) and some are
   domain oriented (you can get a non-exhaustive list from the [Software Sustainability
-  Institute][softwarepublishing])). A dedicated paper describing your software is really something you should consider!
+  Institute][softwarepublishing]). A dedicated paper describing your software is really something you should consider!
   It will give you a lot of visibility and allow you to get a citable paper associated to your software (you can follow
-  the lecture on [Publishing your software] for this).
+  the lecture on [Publishing your software][publishing] for this).
 
 - **Training**: If your software sees a lot of buy-in from the community and is relatively complex to use (not all
   software is), you might want to train others to use it. You can do that via tutorials and/or training events. This is
@@ -226,12 +226,12 @@ Maintenance of the software is tricky. There are two possible scenarios:
   charge of the maintenance and update. You might be working with totally different people than at the beginning of the
   project. So it is important to plan ahead for this in the Software Management Plan.
 
-- The research project comes to an end (and with it, its founding). That’s the tricky situation, long term maintenance
+- The research project comes to an end (and with it, its funding). That’s the tricky situation, long term maintenance
   is difficult because funders do not plan for this (which happens everywhere). If you want to increase the chances
   that your software works in 5 or 10 years, what you could envisage to do is to distribute your software with its own
   computational environment. This ships your software with the required dependencies and put all this in its own
   bubble. This greatly enhances the long term **Reproducibility** of your work. If you are interested to learn more about
-  this, you can enrol in the [Reproducible Computational Environment][reprocompenv].
+  this, you can enrol in the [Reproducible Computational Environment][reprocompenv] module.
 
 In either scenario having accessible and detailed documentation will be really useful for the long term maintenance of
 the code.
@@ -252,16 +252,19 @@ These four items should be on your list in the planning phase.
 
 [agile]: https://en.wikipedia.org/wiki/Agile_software_development
 [busfactor]: https://en.wikipedia.org/wiki/Bus_factor
-[codedesign]: https://romain-thomas-shef.github.io/FAIR_Code_design/
-[documentation]: https://joe-heffer-shef.github.io/FAIR4RS-Documentation/
+[codedesign]: https://fair2-for-research-software.github.io/FAIR_Code_design/
+[dissemination]: https://fair2-for-research-software.github.io/Software_Lifecycle_Planning/Intellectual_property_and_licences.html
+[documentation]: https://fair2-for-research-software.github.io/Documentation/
 [figshare]: https://figshare.com/
 [gh]: https://github.com/
 [gl]: https://gitlab.com/
 [gitzerohero]: https://srse-git-github-zero2hero.netlify.app/
 [git_with_it]: https://fair2-for-research-software.github.io/git-with-it/
 [joss]: https://joss.theoj.org/
-[pythontesting]: https://sylviawhittle.github.io/python-testing-for-research/
-[reprocompenv]: https://ubdbra001.github.io/FAIR4RS-VirtualEnvs/
+[licenses]: https://fair2-for-research-software.github.io/Software_Lifecycle_Planning/Intellectual_property_and_licences.html
+[publishing]: https://doi.org/10.15131/shef.data.29179034
+[pythontesting]: https://fair2-for-research-software.github.io/python-testing-for-research/
+[reprocompenv]: https://fair2-for-research-software.github.io/FAIR4RS-VirtualEnvs/
 [softwarepublishing]: https://www.software.ac.uk/top-tip/which-journals-should-i-publish-my-software
 [softwarex]: https://www.sciencedirect.com/journal/softwarex
 [waterfall]: https://en.wikipedia.org/wiki/Waterfall_model
