@@ -1,5 +1,5 @@
 ---
-title: "Software Managagement plan: Planning ahead"
+title: "Software Management plan: Planning ahead"
 teaching: 10
 exercises: 0
 ---
